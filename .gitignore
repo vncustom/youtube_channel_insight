@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files (Các file biên dịch của Python)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cấu hình môi trường chứa token/mật khẩu
+.env
+.env.local
+.env.*
+
+# Thư mục dữ liệu và log cá nhân
+data/
+logs/
+*.log
+
+# File cấu hình JSON (Chặn toàn bộ file json bao gồm cả client_secret.json)
+*.json
+
+# Các file hệ thống hoặc cấu hình IDE (Bổ sung để sạch repo)
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
